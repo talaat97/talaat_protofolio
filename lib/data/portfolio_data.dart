@@ -306,6 +306,30 @@ class PortfolioData {
       imageAsset: 'assets/images/souq.png',
     ),
 
+    ProjectModel(
+      id: '13',
+      title: 'Ahmed & Tasneem — Wedding Invitation',
+      description:
+          'A romantic digital wedding invitation website built for my brother\'s wedding. '
+          'Features elegant animations, event details, and a beautiful responsive design '
+          'crafted purely with HTML and CSS.',
+      techStack: ['HTML', 'CSS', 'Responsive Design', 'Web Animations'],
+      liveUrl: 'https://ahmed-tasneem-romantic-2.netlify.app/',
+      category: ProjectCategory.web,
+      imageAsset: 'assets/images/wedding.png',
+    ),
+    ProjectModel(
+      id: '14',
+      title: 'Sada — Landing Page',
+      description:
+          'Professional bilingual (Arabic & English) landing page for the Sada AI voice '
+          'task manager app. Features a clean hero section, animated feature highlights, '
+          'step-by-step how-it-works flow, and direct links to Google Play and App Store.',
+      techStack: ['HTML', 'CSS', 'Responsive Design', 'Web Animations'],
+      liveUrl: 'https://sada.buildkeyz.dev',
+      category: ProjectCategory.web,
+      imageAsset: 'assets/images/sada_web.png',
+    ),
     // 4 ── VU ICU (Graduation Project — 2024)
     ProjectModel(
       id: '4',

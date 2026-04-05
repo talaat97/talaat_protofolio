@@ -44,8 +44,8 @@ class _ProjectsSectionState extends State<ProjectsSection> {
           constraints: const BoxConstraints(maxWidth: 1100),
           child: Column(
             children: [
-              AnimatedSection(
-                child: const SectionTitle(
+              const AnimatedSection(
+                child: SectionTitle(
                   label: '04 — Projects',
                   title: 'What I\'ve Built',
                   subtitle: 'A selection of projects I\'m proud of.',

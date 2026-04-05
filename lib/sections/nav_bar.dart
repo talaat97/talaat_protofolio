@@ -76,7 +76,7 @@ class _NavBarState extends State<NavBar> {
                   ]
                 : [],
             border: _scrolled
-                ? Border(
+                ? const Border(
                     bottom: BorderSide(
                         color: AppColors.border, width: 1))
                 : null,
