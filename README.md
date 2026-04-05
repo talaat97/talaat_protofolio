@@ -1,4 +1,4 @@
-# Talaat Mahmoud — Flutter Developer Portfolio
+# Talaat Abazaa — Flutter Developer Portfolio
 
 A complete, professional, responsive portfolio built with **Flutter Web** and deployed on **Netlify**.
 
@@ -59,8 +59,8 @@ lib/
 
 ### Update personal info
 ```dart
-static const String name = 'Talaat Mahmoud';
-static const String email = 'talaatmahmoud977@gmail.com';
+static const String name = 'Talaat Abazaa';
+static const String email = 'talaatAbazaa977@gmail.com';
 static const String location = 'Giza, Egypt 🇪🇬';
 ```
 
@@ -192,4 +192,4 @@ flutter analyze
 
 ## 📄 License
 
-MIT © 2025 Talaat Mahmoud
+MIT © 2025 Talaat Abazaa
